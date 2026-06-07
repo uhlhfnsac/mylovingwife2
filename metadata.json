@@ -1,0 +1,6 @@
+{
+  "name": "For My Beautiful Wife",
+  "description": "A luxury romantic letter and interactive question for my beautiful wife.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
